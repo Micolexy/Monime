@@ -6,7 +6,7 @@ import { Homepage } from "./pages/homepage/Homepage";
 import { Favorites } from "./pages/favorite/Favorites";
 import "./App.css";
 import { Trending } from "./pages/data/Trending";
-import { Movie } from "./pages/data/movie";
+import { Movie } from "./pages/data/Movie";
 import { Anime } from "./pages/data/Anime";
 import { Action } from "./pages/data/Action";
 import { Horror } from "./pages/data/Horror";
