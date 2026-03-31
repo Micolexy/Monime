@@ -1,0 +1,21 @@
+.search-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.search-row .card {
+  width: 100%;        
+  min-width: 0;      
+}
+.fav-text {
+    margin:10px 0 0 25px;
+    font-family:josefin sans;
+}
+
+
+@media (max-width: 768px) {
+  .search-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

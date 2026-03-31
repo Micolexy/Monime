@@ -1,0 +1,26 @@
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #dcd1d1c3;
+  color: #111;
+  transition: 0.3s ease;
+  
+}
+
+
+body.dark {
+  background: linear-gradient(135deg, #414364, #1a0033);
+ color: #b84dff ;
+ overflow-x:hidden;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.main-content {
+  flex: 1;
+}

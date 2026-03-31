@@ -1,0 +1,70 @@
+.details {
+  padding: 30px;
+}
+
+
+.back-btn {
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding:5px;
+  border-radius:5px;
+}
+
+
+.details-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.details-content img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+
+.info {
+  max-width: 500px;
+}
+
+.info h1 {
+  margin-bottom: 10px;
+}
+
+.rating {
+  margin-bottom: 10px;
+}
+
+
+.watch {
+  margin-top: 20px;
+}
+
+.watch a {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #b84dff;
+  border: 1px solid #b84dff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  width: fit-content;
+  transition: 0.3s;
+}
+
+.watch a:hover {
+  background: #b84dff;
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  .details-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .details-content img {
+    width: 200px;
+  }
+}
